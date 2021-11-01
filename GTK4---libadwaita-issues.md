@@ -1,8 +1,7 @@
 This is a list of all known issues seen in the GTK4 + libadwaita port of Dialect:
 
-- [ ] Blurred text in Search Provider details, disabled `PopoverMenu` items, etc. (The cause is `dim-label`. Might be GTK bug.)
+- [ ] Sometimes dimmed widgets get blurred. This includes: text in Search Provider details, disabled `PopoverMenu` items, toolbar buttons loading state, etc. (https://gitlab.gnome.org/GNOME/gtk/-/issues/3833)
 - [ ] Textviews' context menu disabled element coloring is wrong.
-- [ ] Three spinners (the translation spinner and the two listen button spinners) have a visual bug where they seem to jump around. (https://gitlab.gnome.org/GNOME/gtk/-/issues/3833)
 
 ### Language Selector-specific Issues
 
