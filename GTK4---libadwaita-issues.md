@@ -9,3 +9,16 @@ This is a list of all known issues seen in the GTK4 + libadwaita port of Dialect
 - [ ] `GtkPopover` don't have a `focus-widget` property, so the search entry in a language selector isn't focused by default.
 - [ ] You cannot press `Escape` to close the language selector if the search entry is focused.
 - [ ] You cannot press `Return` to choose the first language result.
+
+### Bugs introduced in later PRs
+
+- [ ] AdwCritical errors because of toast queuing issues.
+- [ ] Styling bug where the "Translate" label is miscolored during the action's transition between enabled and disabled.
+
+### Other tasks
+
+These are tasks that need to be completed before the release of the next version:
+
+- [ ] API keys support
+- [ ] Borderless styling (Not absolutely necessary.)
+- [ ] Maybe file translation support? (Not absolutely necessary.)
