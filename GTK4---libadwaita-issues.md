@@ -20,5 +20,5 @@ This is a list of all known issues seen in the GTK4 + libadwaita port of Dialect
 These are tasks that need to be completed before the release of the next version:
 
 - [ ] API keys support
-- [ ] Borderless styling (Not absolutely necessary.)
+- [x] ~Borderless styling (Not absolutely necessary.)~ Implemented.
 - [ ] Maybe file translation support? (Not absolutely necessary.)
