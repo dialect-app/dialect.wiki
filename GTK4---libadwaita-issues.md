@@ -13,12 +13,12 @@ This is a list of all known issues seen in the GTK4 + libadwaita port of Dialect
 ### Bugs introduced in later PRs
 
 - [ ] AdwCritical errors because of toast queuing issues.
-- [ ] Styling bug where the "Translate" label is miscolored during the action's transition between enabled and disabled.
+- [x] Styling bug where the "Translate" label is miscolored during the action's transition between enabled and disabled.
 
 ### Other tasks
 
 These are tasks that need to be completed before the release of the next version:
 
-- [ ] API keys support
+- [x] API keys support
 - [x] ~Borderless styling (Not absolutely necessary.)~ Implemented.
 - [ ] Maybe file translation support? (Not absolutely necessary.)
