@@ -5,10 +5,10 @@ This is a list of all known issues seen in the GTK4 + libadwaita port of Dialect
 
 ### Language Selector-specific Issues
 
-- [ ] Keyboard navigation does not highlight items reliably.
-- [ ] `GtkPopover` don't have a `focus-widget` property, so the search entry in a language selector isn't focused by default.
-- [ ] You cannot press `Escape` to close the language selector if the search entry is focused.
-- [ ] You cannot press `Return` to choose the first language result.
+- [x] Keyboard navigation does not highlight items reliably.
+- [x] `GtkPopover` don't have a `focus-widget` property, so the search entry in a language selector isn't focused by default.
+- [x] You cannot press `Escape` to close the language selector if the search entry is focused.
+- [x] You cannot press `Return` to choose the first language result.
 
 ### Bugs introduced in later PRs
 
