@@ -11,4 +11,8 @@
   
   Make our own implementation so it works with all the services or only support services that provide this feature.
 
+- Offline translation
+
+- Scraping engine
+
 - Image (OCR) translation
