@@ -1,14 +1,3 @@
-## 2.2
-
-- Refactoring
-
-    - [x] Improve code formatting to be more Pythonic
-    - [x] Move to a general "providers" approach, ej: different providers (Google, Lingva) provide different functionality for Dialect in the same python module (Translation, TTS, etc).
-    - [x] Make possible to have different "engines", current libsoup code should be moved to the "HTTP engine"
-
-- [x] Rework TTS system to use libsoup
-- [x] Support Lingva TTS
-
 ## 3.0
 
 Future version of Dialect focused on local-first features.
