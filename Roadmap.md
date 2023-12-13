@@ -2,7 +2,7 @@
 
 Future version of Dialect focused on local-first features.
 
-- Implement a single async providers API for online/offline, so UI code can be simpler.
+- [x] Implement a single async providers API for online/offline, so UI code can be simpler.
   
   Libsoup or threading will be an implementation detail of each provider. We will still provide helper classes that providers can derive from like `SoupProvider` and `LocalProvider`.
 
